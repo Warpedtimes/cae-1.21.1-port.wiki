@@ -21,8 +21,9 @@ Applied Energistics 2 removed the Certus Quartz Seed and Fluix Seed in 1.21. The
   sky solution. The plain crafting recipe for certus seeds stays removed, as in the original.
 - Fluix seeds are crafted from sand and fluix dust (2 seeds).
 
-Differences: the seed always shows its first texture while it grows (the larger textures cannot be shown in 1.21).
-It does not sink slowly, does not make growth particles and has no short pickup delay. Seeds with different growth
+The seed turns into a bigger crystal at a third and at two thirds of its growth, as in AE2 1.18.
+
+Differences: the tooltip doesn't show the growth progress. It does not sink slowly, does not make growth particles and has no short pickup delay. Seeds with different growth
 progress do not stack.
 
 ### Lava Lily
@@ -35,12 +36,16 @@ as before, and you can craft it: a lily pad and 8 source gems make 8 lily items.
 - It looks like stone, magma or lava, depending on what is under it.
 - Standing in one on a **magma block** stops the magma damage.
 
-Differences: the lily stays where it is when its support is removed (Ars' lily dropped). Ars' Volcanic Sourcelink no longer
-grows lilies on lava.
+- It breaks and drops when the block under it is removed, as Ars' lily did.
+
+Difference: Ars' Volcanic Sourcelink no longer grows lilies on lava.
 
 ### Ars Nouveau fibers
 
-Ars Nouveau 5 removed the **Blaze Fiber** and the **End Fiber**. Loot that gave them now gives **Magebloom Fiber**.
+Ars Nouveau 5 removed the **Blaze Fiber** and the **End Fiber**. The port brings them back under their own IDs, in the
+same loot as before, with Ars 1.18's recipes (two magebloom fiber and a blaze powder make two blaze fiber; two blaze fiber
+and a popped chorus fruit make two end fiber) and the original pack's Create mixing (three blaze fiber and 200 mB of
+liquid chorus make three end fiber). Ars 5's armour no longer uses them.
 
 ### Other rebuilt items
 

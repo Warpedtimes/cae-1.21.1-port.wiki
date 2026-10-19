@@ -1,6 +1,6 @@
 # Create: Arcane Engineering (1.21.1 Port)
 
-Version 1.0.0
+Version 1.1.0
 
 This is an **unofficial community port** of **Create: Arcane Engineering**, a Minecraft modpack made by
 **FortnitePro420Xx**. The original runs on Minecraft 1.18.2 with Forge. This port runs on **Minecraft 1.21.1 with
@@ -22,6 +22,8 @@ Original pack: <https://www.curseforge.com/minecraft/modpacks/create-arcane-engi
 - **More to explore.** The world adds Regions Unexplored and Tectonic. Barren biomes are rarer. Many more structure mods
   are added. See [Worldgen and Structures](Worldgen-and-Structures).
 - **Rebuilt content.** AE2 crystal seeds and the Lava Lily are back. See [Removed and Remapped](Removed-and-Remapped).
+- **Works with Create Aeronautics.** It isn't in the pack, but you can add it (planes, balloons, vehicles). See
+  [Added mods](Added-Mods#optional-create-aeronautics).
 - **Extras.** Rain particles, a zoom key, a full-brightness key and shared Xaero's maps for multiplayer.
   See [Added mods](Added-Mods).
 - **Honest list of differences.** See [Known differences](Known-Differences).
@@ -42,7 +44,7 @@ turned on. You can turn shaders off. See [Install](Install).
 
 ## How to install
 
-1. Download **`CAE-1.21.1-Port-1.0.0-Client.zip`** from the
+1. Download **`CAE-1.21.1-Port-1.1.0-Client.zip`** from the
    [Releases page](https://github.com/Warpedtimes/cae-1.21.1-port/releases).
 2. Import it into your launcher:
    - **[Prism Launcher](https://prismlauncher.org/)**: **Add Instance**, then **Import**, and pick the file.
@@ -56,7 +58,7 @@ Step by step instructions, with the memory setting and first launch tips, are in
 
 ## How to run a server
 
-1. Download **`CAE-1.21.1-Port-1.0.0-Server.zip`** from the Releases page and unzip it into an empty folder.
+1. Download **`CAE-1.21.1-Port-1.1.0-Server.zip`** from the Releases page and unzip it into an empty folder.
 2. Install Java 21 and Python 3, then run `python setup.py` once. It installs NeoForge and downloads the mods the zip
    can't include.
 3. Accept the EULA in `eula.txt` and start the server with `start.sh` or `start.bat`. The details are in

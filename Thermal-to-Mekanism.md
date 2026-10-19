@@ -88,29 +88,34 @@ block, plus raw silver and raw nickel). They work with Create and Mekanism: smel
 Mekanism enriching. The alloys signalum, lumium and enderium are made by Create mixing, and constantan by heated mixing.
 Invar is made through the PneumaticCraft invar slurry, as in the original.
 
-Silver and nickel do **not** generate as ore. They come from the void mine and from trades.
+Silver and nickel **ore** generate as Thermal had them (4 veins of 8 per chunk; silver from Y -60 to 40, nickel from Y
+-40 to 120), as pack blocks with Thermal's look. They drop raw metal (fortune works) and need an iron pickaxe. They only
+appear in chunks generated after 1.1.0; before that they came from the void mine and from trades only.
 
 **Other parts**, all `cae` items: rubber and cured rubber, tar, rosin, saw blades, drill heads, copper gears, the
 experience crystal (used by the backpack experience pump upgrade), blizz and basalz rods and the powders (and blitz powder).
 The Blitz Rod became the vanilla **Breeze Rod**.
 
 **Hardened glass.** Obsidian, Enderium, Lumium and Signalum Glass are `cae` blocks with the same toughness. They keep the
-tooltip "Completely Indestructible by Withers". They have no crafting recipes, as in the original: you find them as
-quest rewards and loot.
+tooltip "Completely Indestructible by Withers" and Thermal's connected-texture look (through Fusion). They have
+no crafting recipes, as in the original: you find them as quest rewards and loot.
 
 **Explosives.** Ice, Fire, Glowstone, Ender and Nuclear TNT, and the Glowstone, Explosive and Nuclear Grenades, are
 `cae` items. Right click lights them. Each one then does its effect when the fuse is almost out.
 
 ## Devices that were rebuilt
 
-These were rebuilt as KubeJS blocks. They behave like Thermal's, with the numbers taken from the originals, but they are
-simpler: no power use, no augments, no redstone control and a plain inventory screen.
+These were rebuilt as KubeJS blocks. They behave like Thermal's, with the numbers taken from the originals, and they
+use no power, like Thermal's devices. They look like Thermal's and change look while they work. Hoppers and pipes can
+reach them from every side, as in Thermal. They are simpler: no augments, no redstone setting (they ignore redstone,
+Thermal's default) and a plain inventory screen.
 
 ### Arboreal Extractor (was the Tree Extractor)
 
 Place it against a tree trunk. It fills an 8000 mB tank with the tree's fluid: sap, resin, and the special fluids of the
-pack's magic trees. Fill a bucket by right clicking, or take the fluid with pipes. Bone meal speeds it up.
-It needs no power and uses no sapling.
+pack's magic trees. Fill a bucket by right clicking, or take the fluid with pipes. Bone meal or compost speeds it up:
+right click with it, or put it in with a hopper or a pipe. Sneak and right click with an empty hand to take it back.
+It uses no sapling.
 
 ### Rock Generator
 
@@ -122,7 +127,7 @@ and pipes can take them out.
 ### Aquatic Entangler (the fisher)
 
 Fishes on its own. Water must be in front of it. Add bait (Aquachow, Deep Aquachow or a Junk Net) for better or different
-loot. It has 15 output slots.
+loot. It has 15 output slots. Hoppers and pipes put bait in and take the catch out on any side; the bait stays in.
 
 ### Hive Hopper
 
@@ -131,7 +136,8 @@ resets the hive.
 
 ### Batch Composter
 
-Put compostable items in. It makes compost.
+Put compostable items in. It makes compost, which you can see fill up inside it. Hoppers and pipes put items in and take
+the compost out on any side.
 
 ### Decoctive Diffuser
 

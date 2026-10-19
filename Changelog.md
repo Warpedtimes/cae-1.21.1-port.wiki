@@ -2,6 +2,63 @@
 
 [Home](Home) | [Changes from 1.18.2](Changes-from-1.18.2) | [Known differences](Known-Differences) | [Install](Install)
 
+## 1.1.0
+
+Released 20 October 2026. Worlds from 1.0.0 keep working: no blocks or items were removed. The new ores and the sparser
+structures appear in newly generated chunks.
+
+- **Create Aeronautics** is not in the pack, but it was tested with it and works as an optional add-on.
+  [Added mods](Added-Mods#optional-create-aeronautics) lists the versions and the compatibility patches to add.
+- Structures are much sparser: **Sparse Structures** was added (global factor 3, with the pack's own structures and
+  progression ones kept as they were). See [Worldgen and Structures](Worldgen-and-Structures).
+- Chests in Create structures (Easy Structures, Let The Adventure Begin, Structures Arise) now also roll the pack's
+  Create loot, so looting them is worth it.
+- Fixes for the finale:
+  - the original structures' FramedBlocks (walls, stairs and trims in the egg room, the dry room, the factories and the
+    sun temple) kept their 1.18.2 data and showed up as see-through empty frames; they have their looks again
+  - chests in the trial rooms had empty slots for items from mods that are gone; those items are swapped for their
+    replacements (Thermal TNT, Nullifier, collector and filter, Orb of Temporary Flight, magic feather → elytra, ...)
+  - Create tanks, pipes, depots, chutes and other modded blocks in the structures kept 1.18.2 item and fluid data, so
+    the creative fluid tanks in the trial rooms and the sun temple's essence tanks came up empty; they are full again
+  - a Supplementaries jar in the egg room kept 1.18.2 data that made the game stop placing the room halfway, which left
+    big holes and the first trial without its chest; every structure of the pack now places completely (tested)
+  - the Whirlisprig spawner in the trials has its spawner core set again, and the trials' Redstone Links have their
+    frequencies
+  - dispensers fire the pack's TNT and grenades (Thermal's TNT could be dispensed), so the ice trial's dispensers drop
+    ice TNT onto the magma again
+  - the Source Time Crystal was invisible (its see-through texture was drawn as cutout); the oil pump and oil tower were
+    invisible once their multiblock formed
+  - opening the Source Time Crystal's ponder crashed the game (the spell turret in the scene kept 1.18.2 data); every
+    ponder scene of the pack now opens (tested)
+  - the end-game structures were checked block by block against the original: blocks from mods that are gone (Tinkers
+    tanks, now holding their soul essence and fuel, Create Deco catwalks and decals, Forbidden Arcanus' darkstone rods,
+    Dave's gauge, soft air and the ice room's smoke) are back, Chipped's pillars and tiles connect as they did, and a few repainted textures
+    are the old ones again
+  - the arcane temple's water stays in its channels, and the sun temple's dead bushes and the insanity room's palm
+    saplings no longer pop off when the structure is placed (palm saplings can be planted on dirt again, as in 1.18.2)
+  - the trial rooms' kit chests had lost their collectors and nullifiers, and the ice room's book pile a book; they are
+    back (the book is Frost Walker now: Forbidden Arcanus no longer has Permafrost)
+  - the void rooms protect the restored blocks again (decals, catwalks, the gauge, the smoke, the Tinkers tanks and the
+    darkstone rods), as in the original
+  - rooms that were already placed in a world keep the old look until they are placed again
+- Quests checked against the original, one by one:
+  - an Amplified Skeleton is made as in the original again: a Soul right clicked on one of Dave's skeletons (all six are
+    back). The port had moved it to a skeleton skull
+  - the time crystal chapter asks for Dave's Laying Skeleton again, and a hidden finale quest and chapter M3's icon use
+    Dave's Warning sign again; the Tips chapter shows Dave's arrow signs, as in the original
+  - the finale's Vexing Juice quest asked for another amethyst block than the one the juice makes, and the Source Candy
+    Rock took plain moss and amethyst blocks instead of the ones the juices make; both are as in the original again
+- Distant Horizons, C2ME, ImmediatelyFast, Lithium and Noisium were added (Farsight was already in the pack). Distant Horizons' server-side
+  generation is capped at 512 chunks so it doesn't swamp the server. The pack's own mod also fixes a clash between Distant
+  Horizons and Chunky that threw players off a server when Create Aeronautics (Sable) was added.
+- Closer to the original (see [Known differences](Known-Differences)):
+  - silver and nickel ore generate again, with Thermal's look and numbers (in newly generated chunks)
+  - AE2 crystal seeds grow into the bigger crystal looks
+  - the Lava Lily drops when the block under it goes, and drops itself when broken
+  - Blaze Fiber and End Fiber are back, with their recipes and loot
+  - Almost Unified also merges loot (steel and the other shared metals)
+  - PneumaticCraft's Creative Compressed Iron Block no longer crashes the client when right clicked
+
 ## 1.0.0 (first public release)
 
 The port began on 18 October 2026. This is the first version shared publicly. It is

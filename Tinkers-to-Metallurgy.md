@@ -52,7 +52,9 @@ allows it:
 - **Entity melting.** In Metallurgy the crucible hurts the entity and gives the fluid when it dies. The pack's recipes
   deal 1 damage per tick (the original had none), so the entities can actually die.
 - **Ichor Slime Ball** is now a **Magma Cream**.
-- The **Necrotic Bone** is only made by haunting a bone with Create. It is not a drop from wither skeletons.
+- The **Necrotic Bone** is the pack's `cae:necrotic_bone`, made by haunting a bone with Create. Wither skeletons drop
+  Architect's Palette's withered bones instead, as they did in the 1.18.2 pack (Architect's Palette changed their bones
+  before Tinkers could).
 - The **greenheart, skyroot and bloodshroom** logs that one task asked for are now Oh The Biomes We've Gone's green
   enchanted, blue enchanted and redwood logs.
 

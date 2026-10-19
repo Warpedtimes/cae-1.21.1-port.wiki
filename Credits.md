@@ -52,6 +52,7 @@ The pack also contains one mod of its own, `cae-3.0.0.jar` (source in `core/`). 
 | Collective | Serilum | [link](https://www.curseforge.com/minecraft/mc-mods/collective) |
 | Comforts (Fabric/Forge/Quilt) | TheIllusiveC4 | [link](https://www.curseforge.com/minecraft/mc-mods/comforts) |
 | Common Capabilities | kroeser | [link](https://www.curseforge.com/minecraft/mc-mods/common-capabilities) |
+| Concurrent Chunk Management Engine (NeoForge) | ishland | [link](https://modrinth.com/mod/c2me-neoforge) |
 | Configured | MrCrayfish | [link](https://www.curseforge.com/minecraft/mc-mods/configured) |
 | ConnectedTexturesMod | tterrag1098 | [link](https://www.curseforge.com/minecraft/mc-mods/ctm) |
 | Connectivity[Forge/Fabric] | someaddon | [link](https://www.curseforge.com/minecraft/mc-mods/connectivity) |
@@ -81,6 +82,7 @@ The pack also contains one mod of its own, `cae-3.0.0.jar` (source in `core/`). 
 | Cyclops Core | kroeser | [link](https://www.curseforge.com/minecraft/mc-mods/cyclops-core) |
 | Decorative Blocks Reborn | bigenergy | [link](https://modrinth.com/mod/decorative-blocks-reborn) |
 | Default Options | BlayTheNinth | [link](https://www.curseforge.com/minecraft/mc-mods/default-options) |
+| Distant Horizons | jeseibel, coolGi, TomTheFurry, Ran, cola98765, Morippi | [link](https://modrinth.com/mod/distanthorizons) |
 | Do a Barrel Roll | enjarai | [link](https://www.curseforge.com/minecraft/mc-mods/do-a-barrel-roll) |
 | Dramatic Doors | FizzWare, Kitteh6660 | [link](https://www.curseforge.com/minecraft/mc-mods/dramatic-doors) |
 | Drippy Loading Screen [Forge] | Keksuccino | [link](https://www.curseforge.com/minecraft/mc-mods/drippy-loading-screen) |
@@ -93,7 +95,7 @@ The pack also contains one mod of its own, `cae-3.0.0.jar` (source in `core/`). 
 | Extreme sound muffler (Forge) | LeoBeliik | [link](https://www.curseforge.com/minecraft/mc-mods/extreme-sound-muffler) |
 | FancyMenu [Forge] | Keksuccino | [link](https://www.curseforge.com/minecraft/mc-mods/fancymenu) |
 | Farmer's Delight | vectorwing | [link](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) |
-| Farsight [Forge] | someaddon | [link](https://www.curseforge.com/minecraft/mc-mods/farsight) |
+| Farsight [Forge/Neo] | someaddon | [link](https://www.curseforge.com/minecraft/mc-mods/farsight) |
 | Fast Leaf Decay | olafskiii | [link](https://www.curseforge.com/minecraft/mc-mods/fast-leaf-decay) |
 | FerriteCore (Forge) | malte0811 | [link](https://www.curseforge.com/minecraft/mc-mods/ferritecore) |
 | FindMe | Buuz135 | [link](https://www.curseforge.com/minecraft/mc-mods/findme) |
@@ -119,6 +121,7 @@ The pack also contains one mod of its own, `cae-3.0.0.jar` (source in `core/`). 
 | GlitchCore | Adubbz | [link](https://modrinth.com/mod/glitchcore) |
 | GuideME | shartte | [link](https://modrinth.com/mod/guideme) |
 | Iceberg [Forge] | Grend_G | [link](https://www.curseforge.com/minecraft/mc-mods/iceberg) |
+| ImmediatelyFast | RaphiMC | [link](https://modrinth.com/mod/immediatelyfast) |
 | Immersive Weathering: Renewed | QanoriaPorts | [link](https://modrinth.com/mod/immersive-weather-renewed) |
 | Integrated API | craisinlord | [link](https://modrinth.com/mod/integrated-api) |
 | Integrated Crafting | kroeser | [link](https://www.curseforge.com/minecraft/mc-mods/integrated-crafting) |
@@ -149,6 +152,7 @@ The pack also contains one mod of its own, `cae-3.0.0.jar` (source in `core/`). 
 | Large Ore Deposits | EnderLanky | [link](https://www.curseforge.com/minecraft/mc-mods/large-ore-deposits) |
 | LDLib | KilaBash | [link](https://www.curseforge.com/minecraft/mc-mods/ldlib) |
 | Legendary Tooltips [Forge] | Grend_G | [link](https://www.curseforge.com/minecraft/mc-mods/legendary-tooltips) |
+| Lithium | jellysquid3, 2No2Name | [link](https://modrinth.com/mod/lithium) |
 | Lithostitched | Apollo | [link](https://modrinth.com/mod/lithostitched) |
 | Login Protection[Forge/Fabric] | someaddon | [link](https://www.curseforge.com/minecraft/mc-mods/login-protection) |
 | Loot Integrations[Forge/Fabric] | someaddon | [link](https://www.curseforge.com/minecraft/mc-mods/loot-integrations) |
@@ -169,6 +173,7 @@ The pack also contains one mod of its own, `cae-3.0.0.jar` (source in `core/`). 
 | MSS - Moog's Soaring Structures | FinnDog_123 | [link](https://modrinth.com/mod/mss-moogs-soaring-structures) |
 | Multiblocked2 | KilaBash | [link](https://modrinth.com/mod/multiblocked2) |
 | Nature's Compass | Chaosyr | [link](https://www.curseforge.com/minecraft/mc-mods/natures-compass) |
+| Noisium | Steveplays | [link](https://modrinth.com/mod/noisium) |
 | Oh The Biomes We've Gone | Potion Studios (team), JT122406, AOCAWOL | [link](https://modrinth.com/mod/oh-the-biomes-weve-gone) |
 | Oh The Trees You'll Grow | CorgiTaco, JT122406 | [link](https://modrinth.com/mod/oh-the-trees-youll-grow) |
 | Ok Zoomer - It's Zoom! | Ennui, Up | [link](https://modrinth.com/mod/ok-zoomer) |
@@ -198,6 +203,7 @@ The pack also contains one mod of its own, `cae-3.0.0.jar` (source in `core/`). 
 | Sophisticated Core | P3pp3rF1y | [link](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) |
 | Sophisticated Storage | P3pp3rF1y | [link](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage) |
 | spark | Iucko | [link](https://www.curseforge.com/minecraft/mc-mods/spark) |
+| Sparse Structures | m (Modrinth) | [link](https://modrinth.com/mod/sparsestructures) |
 | Steam 'n' Rails Neoforge | PoppyBlossom, Chameleon538 | [link](https://modrinth.com/mod/create-steam-n-rails-1.21.1) |
 | Structory: Towers | Stardust Labs (team), catter1 | [link](https://modrinth.com/mod/structory-towers) |
 | SuperMartijn642's Config Lib | SuperMartijn642 | [link](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib) |
@@ -231,7 +237,8 @@ The pack also contains one mod of its own, `cae-3.0.0.jar` (source in `core/`). 
 | YUNG's Better Witch Huts | Refresh Studios (team), YUNGNICKYOUNG, Acarii, Drullkus | [link](https://modrinth.com/mod/yungs-better-witch-huts) |
 | Zeta | Vazkii, Siuolplex, quat, MehVahdJukaar, IThundxr, Partonetrain, BrokenK3yboard | [link](https://modrinth.com/mod/zeta) |
 
-That is 210 mods in total, libraries included.
+That is 217 mods in total, libraries included.
+
 
 ## Thanks
 

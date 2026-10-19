@@ -83,6 +83,32 @@ Libraries added for them: YUNG's API, Cristel Lib, Moog's Structure Lib, Integra
 
 Structure Expansion was tried and **dropped**. It crashes the game together with Integrated API.
 
+### Structures are sparser now
+
+About 40 mods add structures, and players found them "incredibly common". The port adds **Sparse Structures**. It
+multiplies the spacing and separation of every structure set (so a set places about nine times fewer structures with
+the global factor 3). The settings are in `config/sparsestructures.json5`; they need a restart and only change chunks
+that are not generated yet.
+
+- Global factor 3. For example Create: Let The Adventure Begin's plains houses go from 48 to 144 chunks apart, and
+  Towns and Towers' towns from 51 to 153.
+- Factor 2 for Create: Structures Arise and some of Moog's Soaring Structures, factor 1.5 for the rest of them, the
+  Nether fortresses, End cities, ocean monuments and the pack's workhouse (these are already far apart or are needed
+  for progress).
+- Factor 1 (untouched): the arcane temple, the catalyst geodes, oil, the Koro shrine, meteorites, strongholds,
+  mineshafts, Lost Castle, and the scenery landforms of Oh The Biomes We've Gone (arches, plateaus, lakes).
+
+### Loot in Create structure chests
+
+- Create: Easy Structures' three chests (common, rare, epic) and the Create: Let The Adventure Begin loot tables keep
+  their own loot, with fewer rolls in Easy Structures (the epic chest lost the Refined Radiance, Chromatic Compound,
+  netherite scrap and end crystal), and roll the pack's Create loot tables (`loot:chests/create/bad`, `normal` and
+  `good`) on top. LTAB chests roll them with a chance of 30 to 80 percent, rarer chests better tables.
+- Create: Structures Arise uses vanilla loot tables for its chests, so those get a few items of the pack's Create loot
+  through Loot Integrations (dungeon, bastion, shipwreck, pillager outpost, stronghold library, village armorer and
+  weaponsmith chests). Vanilla structures of those kinds get them too.
+- `create_ltab:rare_loot`, which the sand houses use but the mod does not ship, exists now.
+
 ### The end? (the arcane temple)
 
 The quest "The end?" needs the **arcane temple** (`cae:arcane_temple`). It opens the chapter "Arcane Alchemistry".

@@ -30,6 +30,53 @@ These only run on your own computer. You can play on a server without them being
 
 You can change all keys in **Options, Controls, Key Binds**.
 
+## Optional: Create Aeronautics
+
+**Create Aeronautics is not in the pack, but it works with it** if you want planes, hot-air balloons, propellers and
+land vehicles. It was tested with the pack: the game starts, players can join a server, builds assemble, fly, fall and
+float, they render with shaders on and off, and they survive a restart. Its blocks use their own recipes; they are not
+part of the pack's machine progression.
+
+To add it, put these in the `mods` folder of **every player and the server** (all from Modrinth; the versions are the
+ones that were tested):
+
+| Mod | Version | Why |
+|---|---|---|
+| Create Aeronautics | 1.3.2 | The mod itself (it includes Simulated and Offroad). |
+| Sable | 2.0.6 | The physics engine it runs on (required). |
+| Create Stuff 'N Additions x Sable & Aeronautics Compat | 1.0.4 | The pack has Create Stuff & Additions, which crashes without it. |
+| Create: Crafts & Additions and Aeronautics Compat | 1.0.0 | Docking connectors carry Crafts & Additions power. |
+| Create Additions - Sable Compat | 0.1.13 | Crafts & Additions wires connect to and between moving builds. |
+| Sable: Physics Compat | 1.3.0 | Sensible weights for blocks from other mods. |
+| Create Aeronautics: Compatibility | 1.1.3 | PneumaticCraft and a few other mods on moving builds. |
+| Create Aeronautics: Mekanism Compatibility | 0.1.21 | Mekanism machines and pipes on moving builds. |
+| Create Aeronautics x Curios API Compat | 2.0 | The aviator's goggles and linked typewriter in Curios slots. |
+| Aeronautics Hot Air Fix (players only) | 1.1.1 | Hides the hot-air overlay inside balloons, which glitches with shaders. |
+| Jade Sable Compat (players only) | 1.3.0 | Jade shows the right block on moving builds. |
+
+Known issues with it:
+
+- With Iris shaders on, a few Aeronautics effects (such as rope and spring shadows) can look wrong. Turning shaders off
+  fixes them.
+- Distant Horizons, Sable and Chunky together threw players off a server a few seconds after joining. The pack's own
+  mod fixes this, so use the pack's version of `cae-3.0.0.jar` (1.1.0 or later).
+- Once, a server with Sable took more than five minutes to save the world when stopping. Make a backup before adding
+  it to a world you care about.
+
+## Performance and view distance
+
+Added in 1.1.0.
+
+| Mod | What it does |
+|---|---|
+| Distant Horizons | Shows far-away terrain as simplified models, well past the normal render distance. Complementary shaders support it. |
+| C2ME | Loads and generates chunks on several threads. This NeoForge port is an alpha. |
+| Noisium | Speeds up world generation. |
+| Lithium | Speeds up game logic (mobs, blocks, physics of vanilla things). |
+| ImmediatelyFast (client only) | Speeds up drawing the HUD, text and other simple things. |
+
+Farsight, which keeps chunks your game has already received beyond the server's view distance, was already in the pack.
+
 ## Maps
 
 | Mod | What it does |
