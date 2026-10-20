@@ -2,6 +2,21 @@
 
 [Home](Home) | [Changes from 1.18.2](Changes-from-1.18.2) | [Known differences](Known-Differences) | [Install](Install)
 
+## 1.2.2
+
+Released 20 October 2026. Only server-side recipes and structure data changed: any 1.2.x client joins a 1.2.2 server,
+and worlds keep working.
+
+- **Pressing a copper ingot makes a copper sheet again**, never a bronze sheet. The pack has no bronze (anything that
+  needed bronze takes copper), but that swap had also turned Create: Alloyed's bronze sheet recipe into a second
+  copper-ingot pressing recipe. Every recipe that makes bronze is gone now, so copper no longer turns into Alloyed's
+  bronze blocks, ingots, nuggets or casing, or into Create: Metallurgy's molten bronze. Recipes that use bronze still
+  take copper.
+- **Far fewer pillagers around Abandoned Temples** (Integrated Dungeons Arise). The whole area around a temple, up to
+  225 by 132 blocks and mostly open ground, spawned nothing but pillagers, day and night. Now the temple keeps only its
+  own illagers and spawners. Integrated Dungeons Arise's Bandit Village and Illager Campsite and Create: Let The
+  Adventure Begin's King's Castle spawn their pillagers only inside their buildings. Pillager outposts are unchanged.
+
 ## 1.2.1
 
 Released 20 October 2026. Only the client changed: it joins a 1.2.0 server, and worlds keep working.
