@@ -2,6 +2,37 @@
 
 [Home](Home) | [Changes from 1.18.2](Changes-from-1.18.2) | [Known differences](Known-Differences) | [Install](Install)
 
+## 1.2.0
+
+Released 20 October 2026. Most of the [Known differences](Known-Differences) are ported back from 1.18.2. Worlds from
+1.1.0 keep working: devices already placed keep their contents. Players need the 1.2.0 client to join a 1.2.0 server.
+
+- **Thermal's devices** are real blocks of the pack's own mod and work as in Thermal 1.18.2: Thermal's screens with
+  progress bars and gauges, redstone control, augments (area, potion, filter, XP, tank, energy and upgrade augments) and
+  filters, the same speeds, and the working looks (the extruder's light, the real fluid and potion colours in the
+  windows). Back in the pack: the **Vacuumulator** (Device Collector), the **Phyto-Soil Infuser** with Phyto-Soil, the
+  **Tinker's Workbench**, **Phytogro**, compost and Aqua-Chow. The Hive Hopper, Decoctive Diffuser and Nullifier behave
+  as Thermal's (filters included). The trial rooms' kit chests hold the Vacuumulator again, with its original filter.
+- **All of Thermal's explosives** are back: Glacial, Inferno, Radiant, Disruption, Nuclear, Tectonic, Fulminating,
+  Phyto, Redstone and Slime TNT, their grenades, and TNT minecarts for all ten. The TNT are placeable blocks again, lit
+  like vanilla TNT, and every effect, radius and fuse is Thermal's.
+- **Magic Feather** (flight near an active beacon, worn in the charm slot) is back, and the tips quest asks for it again.
+- **Compressed Creativity's heater** is back: PneumaticCraft heat in, boiler and basin heat out, as in 1.18.2.
+- **Blood Slime Ball** (Coagulated Blood) is back in the Netherrack chapter and its sequenced assembly; Create makes the
+  blood.
+- **Permafrost** is a Forbidden Arcanus enchantment again: it keeps an Edelwood Lava Bucket from burning, and the ice
+  room's books have it again.
+- Volcanic Sourcelinks grow **Lava Lilies** again. AE2 seeds show their growth in the tooltip. Ars armour upgrades need
+  **Blaze Fiber** and **End Fiber** again.
+- Silver and nickel ore are added to chunks made before 1.1.0 the first time they load.
+- Quests without a task complete as soon as what they wait for is done; the seven such quests are as in the original.
+- PneumaticCraft's Creative Compressed Iron Block opens its screen. Right-clicking an unformed Multiblocked2 controller
+  shows the structure it needs.
+- Structures: Dave's helmets, boilers and vents and the Supplementaries wall lantern are back in the overworld
+  structures; every restored block has its 1.18.2 collision and outline; Create's tanks, pipes and pump, Ars' relay
+  collector and ritual brazier, Supplementaries' jar, globe and crank, Immersive Weathering's tinted mossy blocks and the
+  last drifted textures have their 1.18.2 looks.
+
 ## 1.1.0
 
 Released 20 October 2026. Worlds from 1.0.0 keep working: no blocks or items were removed. The new ores and the sparser

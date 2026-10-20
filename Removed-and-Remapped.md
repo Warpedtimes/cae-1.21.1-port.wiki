@@ -38,14 +38,15 @@ as before, and you can craft it: a lily pad and 8 source gems make 8 lily items.
 
 - It breaks and drops when the block under it is removed, as Ars' lily did.
 
-Difference: Ars' Volcanic Sourcelink no longer grows lilies on lava.
+A Volcanic Sourcelink grows them on the lava around it, as in 1.18.2.
 
 ### Ars Nouveau fibers
 
 Ars Nouveau 5 removed the **Blaze Fiber** and the **End Fiber**. The port brings them back under their own IDs, in the
 same loot as before, with Ars 1.18's recipes (two magebloom fiber and a blaze powder make two blaze fiber; two blaze fiber
 and a popped chorus fruit make two end fiber) and the original pack's Create mixing (three blaze fiber and 200 mB of
-liquid chorus make three end fiber). Ars 5's armour no longer uses them.
+liquid chorus make three end fiber). Ars 5 upgrades one armour set in tiers; the first upgrade takes 6 Blaze Fiber and
+the second 6 End Fiber, so a full set costs the same 24 fibres as in 1.18.2.
 
 ### Other rebuilt items
 
@@ -54,13 +55,22 @@ liquid chorus make three end fiber). Ars 5's armour no longer uses them.
 - Forbidden and Arcanus' **reinforced deorum tools** exist, but without models, names or attack values in the new version.
   The port restores them as in 1.18.2.
 - **Time in a Bottle** is part of the pack's own mod.
+- **Magic Feather** (`magicfeather:magicfeather`) is part of the pack's own mod: worn in the charm slot, it lets you fly
+  within 10 + 10 blocks per level of an active beacon; leaving the range, you keep flying until you land, with no fall
+  damage. Same recipe and config as the original, and the tips quest asks for it again.
+- **Compressed Creativity's heater** (`compressedcreativity:heater`) is part of the pack's own mod: PneumaticCraft heat
+  in, Blaze Burner heat out for Create boilers and basins (100, 200 and 300 degrees Celsius give passive, kindled and
+  seething). A PneumaticCraft Heat Pipe directly under a fluid tank still heats a boiler too, so boilers built in 1.1.0
+  keep working.
+- **Blood Slime Ball** (`tconstruct:blood_slime_ball`, Coagulated Blood) and Tinkers' blood fluid are back: a heated
+  Create mixer turns 5 rotten flesh into 250 mB of blood, and compacting turns 250 mB into a ball.
+- Forbidden and Arcanus' **Permafrost** enchantment is back as a data enchantment: an Edelwood Lava Bucket with it no
+  longer burns.
 
 ## Items that were swapped
 
 | Original | Now | Note |
 |---|---|---|
-| Magic Feather | Elytra | The one quest that wanted it asks for an elytra. There is no flight charm. |
-| Compressed Creativity heater | PneumaticCraft Heat Pipe | The tips quest says so. See below for boilers. |
 | Forbidden and Arcanus Dark Rune | Rune | The new version has only one rune. |
 | Forbidden and Arcanus Dark Soul | Soul | |
 | Forbidden and Arcanus Cloth, Sanity Meter | White Wool, Clock | Only in loot tables. |
@@ -72,12 +82,6 @@ liquid chorus make three end fiber). Ars 5's armour no longer uses them.
 | Slime Pickaxe given in the void | Iron Pickaxe | |
 | Integrated Dynamics crafting parts | Integrated Crafting | They moved to another mod. |
 | Biomes You'll Go woods | Oh The Biomes We've Gone woods | Same trees, in the new mod. |
-
-### Boilers
-
-Create boilers used to get heat from Compressed Creativity. Now a **PneumaticCraft Heat Pipe directly under a fluid tank**
-heats it. 100, 200 and 300 degrees Celsius give a passive, a kindled and a seething boiler. The heat drains as it did in
-the original.
 
 ### 'Dustrial Decor and other decoration
 

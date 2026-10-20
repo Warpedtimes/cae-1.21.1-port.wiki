@@ -62,7 +62,6 @@ Thermal's dynamos are replaced **by role**, with Mekanism Generators:
 | Energy Cell | Mekanism Basic Energy Cube |
 | Fluid Cell | Mekanism Basic Fluid Tank |
 | Aqueous Accumulator (water generator) | Mekanism Electric Pump |
-| Item Collector | PneumaticCraft Omnidirectional Hopper |
 
 Nobody burns coins for power any more, so the numismatic dynamo is only a name for the solar generator.
 
@@ -75,7 +74,8 @@ Nobody burns coins for power any more, so the numismatic dynamo is only a name f
 | Item and fluid filter augments | Mekanism Filter Upgrade |
 
 Mekanism lets you put at most 8 speed upgrades in one machine, so a stack of many from a quest reward is more than one
-machine can use.
+machine can use. Thermal's own augments are back too (`cae:` items with Thermal's names and recipes), for the rebuilt
+devices below.
 
 ## Coins, metals and parts
 
@@ -89,8 +89,8 @@ Mekanism enriching. The alloys signalum, lumium and enderium are made by Create 
 Invar is made through the PneumaticCraft invar slurry, as in the original.
 
 Silver and nickel **ore** generate as Thermal had them (4 veins of 8 per chunk; silver from Y -60 to 40, nickel from Y
--40 to 120), as pack blocks with Thermal's look. They drop raw metal (fortune works) and need an iron pickaxe. They only
-appear in chunks generated after 1.1.0; before that they came from the void mine and from trades only.
+-40 to 120), as pack blocks with Thermal's look. They drop raw metal (fortune works) and need an iron pickaxe. Chunks generated
+before 1.1.0 get them the first time they load.
 
 **Other parts**, all `cae` items: rubber and cured rubber, tar, rosin, saw blades, drill heads, copper gears, the
 experience crystal (used by the backpack experience pump upgrade), blizz and basalz rods and the powders (and blitz powder).
@@ -100,15 +100,20 @@ The Blitz Rod became the vanilla **Breeze Rod**.
 tooltip "Completely Indestructible by Withers" and Thermal's connected-texture look (through Fusion). They have
 no crafting recipes, as in the original: you find them as quest rewards and loot.
 
-**Explosives.** Ice, Fire, Glowstone, Ender and Nuclear TNT, and the Glowstone, Explosive and Nuclear Grenades, are
-`cae` items. Right click lights them. Each one then does its effect when the fuse is almost out.
+**Explosives.** All of Thermal's explosives are `cae` blocks and items with Thermal's names, recipes and effects:
+Glacial, Inferno, Radiant, Disruption, Nuclear, Tectonic, Fulminating, Phyto, Redstone and Slime TNT, their grenades,
+and TNT minecarts for all ten. The TNT are placed and lit like vanilla TNT (flint and steel, redstone, fire, other
+explosions or a dispenser); grenades are thrown with a right click and go off where they land. Radius 9 for the TNT,
+5 for grenades and 8 for the minecarts, as in Thermal. Ice and Fire TNT in the overworld keep the pack's own 3 block
+version.
 
 ## Devices that were rebuilt
 
-These were rebuilt as KubeJS blocks. They behave like Thermal's, with the numbers taken from the originals, and they
-use no power, like Thermal's devices. They look like Thermal's and change look while they work. Hoppers and pipes can
-reach them from every side, as in Thermal. They are simpler: no augments, no redstone setting (they ignore redstone,
-Thermal's default) and a plain inventory screen.
+These are blocks of the pack's own mod and behave like Thermal 1.18.2's, with the numbers taken from the originals:
+Thermal's screens (progress bars, fluid gauges, the redstone and augment tabs), redstone control, augment slots,
+filters where Thermal had them, and the same speeds. They use no power, like Thermal's devices, look like Thermal's and
+change look while they work. Hoppers and pipes can reach them from every side, as in Thermal. A broken device keeps
+its augments and settings.
 
 ### Arboreal Extractor (was the Tree Extractor)
 
@@ -117,7 +122,7 @@ pack's magic trees. Fill a bucket by right clicking, or take the fluid with pipe
 right click with it, or put it in with a hopper or a pipe. Sneak and right click with an empty hand to take it back.
 It uses no sapling.
 
-### Rock Generator
+### Igneous Extruder (was the Rock Generator)
 
 Makes stone items. It needs a lava source next to it, and water (or ice) on another side, like Thermal's Igneous
 Extruder. Cobblestone, stone, blackstone, basalt and deepslate work as in Thermal. The pack's own stone types (the 19
@@ -148,16 +153,25 @@ potion fluid. You can also right click it with a potion bottle.
 ### Nullifier
 
 Destroys any item or fluid put into it. Hoppers and pipes can feed it. Right click with a stack to destroy the stack.
+With an item filter augment it only destroys what its filter allows.
+
+### Vacuumulator (the Device Collector)
+
+Pulls item entities around it into its inventory, with an item filter (the trial rooms' kit chests hold one set up as
+in the original).
+
+### Phyto-Soil Infuser
+
+Charges the Phyto-Soil around it, which makes crops on it grow faster. Phyto-Soil and Phytogro are back as pack items.
+
+### Tinker's Workbench
+
+Puts augments into items that take them and fills or charges items, as Thermal's did.
 
 For the exact differences from Thermal's devices, see [Known differences](Known-Differences).
 
 ## What was not rebuilt
 
-- **Phyto-Soil Infuser.** It only charged Thermal's Phyto-Soil blocks. Those blocks are not in the pack, and nothing in
-  the pack's quests or recipes used the device. A new one would be a new game mechanic with an old name, so it was left
-  out.
-- **Tinker's Workbench.** It installed Thermal augments and charged Thermal items. Augments became Mekanism upgrades, which
-  install in the machine itself, so the bench has no job left.
 - **Rose gold, cinnabar, niter, apatite**, the press dies and the mushroom spores. The original pack hid or removed them
   anyway.
 
