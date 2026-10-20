@@ -2,6 +2,24 @@
 
 [Home](Home) | [Changes from 1.18.2](Changes-from-1.18.2) | [Known differences](Known-Differences) | [Install](Install)
 
+## 1.2.1
+
+Released 20 October 2026. Only the client changed: it joins a 1.2.0 server, and worlds keep working.
+
+- Blocks that still exist in 1.21.1 have their 1.21.1 look again. 1.1.0 and 1.2.0 had painted some of them back to
+  their 1.18.2 look; only blocks of mods that are gone keep their 1.18.2 look, since they have no other. Back to the
+  1.21.1 look:
+  - Create's fluid tanks, pipes, glass and encased pipes, mechanical pump, fluid valve, spout, rope pulley and Redstone
+    Link
+  - glass, tinted glass and stained glass (Glassential's connected glass again)
+  - the mossy blocks (no more biome-tinted moss)
+  - Ars Nouveau's sourcestone, archwood trapdoor, relay collector, ritual brazier and arcane core
+  - Supplementaries' jar, globe, crank, faucet and gold trapdoor
+  - Forbidden Arcanus' arcane crystal block and chiseled arcane polished darkstone, Immersive Weathering's permafrost,
+    Biomes O' Plenty's jacaranda leaves, log and saplings and mahogany sapling, Biomes We've Gone's dacite and white
+    mangrove bookshelf, Create Deco's brass sheet metal and industrial iron, AE2's sky stone tank and Rechiseled's quartz
+    small tiles
+
 ## 1.2.0
 
 Released 20 October 2026. Most of the [Known differences](Known-Differences) are ported back from 1.18.2. Worlds from

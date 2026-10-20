@@ -14,6 +14,10 @@ In testing, every quest item can be made, except two that are unobtainable by de
 - **Create: Metallurgy instead of the Tinkers smeltery.** Heat comes from blaze burners, and melting times follow
   Metallurgy. See [Tinkers to Metallurgy](Tinkers-to-Metallurgy).
 - **Biomes are different.** Different mods make up the overworld. See [Worldgen and Structures](Worldgen-and-Structures).
+- **Blocks look as their 1.21.1 mods draw them.** Several mods repainted blocks between 1.18.2 and 1.21.1 (Create's
+  tanks and pipes, connected glass, Ars Nouveau's sourcestone, the mossy blocks and others). Blocks that still exist keep
+  the new look. Only blocks of mods that are gone were brought back with their 1.18.2 look, so the original structures
+  have no holes.
 
 ## Machines and devices
 
