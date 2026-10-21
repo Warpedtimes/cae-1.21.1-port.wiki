@@ -2,6 +2,24 @@
 
 [Home](Home) | [Changes from 1.18.2](Changes-from-1.18.2) | [Known differences](Known-Differences) | [Install](Install)
 
+## 1.2.4
+
+Released 21 October 2026. Fixes from a second audit. Server-side scripts plus the core mod; any 1.2.x client joins (the
+augment fix needs the 1.2.4 client).
+
+- Magic Feather flight no longer stays on after logging in away from the beacon or without the feather.
+- Only one Time in a Bottle in an inventory gains time (two new bottles both filled). A bottle used on a block it
+  can't speed up (a chest, a sign) no longer uses up time.
+- The wooden axe moves a Skystone Catalyst only into free space (air or water) inside the world; it used to overwrite
+  what was there, or lose the catalyst above the build limit.
+- Wraiths turn soulless sand into soul sand in the Nether too, also when standing on top of it.
+- A task scroll opened in the first second after a server start is no longer used up for nothing.
+- The Essential Orb takes only the singularities it needs, not the whole dropped stack.
+- Shift-clicking an augment into a device with the augment tab open no longer leaves a ghost item (needs the new
+  client). The Heater's debug lines show only while sneaking.
+- Copying corundum in a basin now needs superheat, and copying flowers needs heat. In 1.18.2 both took a powered
+  radiant-tier Thermal machine; the port had made them free.
+
 ## 1.2.3
 
 Released 21 October 2026. Fixes from a progression audit. Server-side scripts and data, plus one core mod change (Tinker's Workbench); any 1.2.x

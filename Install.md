@@ -2,7 +2,7 @@
 
 [Home](Home) | [Changes from 1.18.2](Changes-from-1.18.2) | [Known differences](Known-Differences) | [Credits](Credits)
 
-This page covers **Create: Arcane Engineering (1.21.1 Port)**, version 1.2.3.
+This page covers **Create: Arcane Engineering (1.21.1 Port)**, version 1.2.4.
 
 You need:
 
@@ -18,14 +18,14 @@ pack file tells the launcher what to download.
 
 ## Client (playing)
 
-The client download is **`CAE-1.21.1-Port-1.2.3-Client.zip`** on the
+The client download is **`CAE-1.21.1-Port-1.2.4-Client.zip`** on the
 [Releases page](https://github.com/Warpedtimes/cae-1.21.1-port/releases). It is a CurseForge-format modpack: it lists
 the mods, and your launcher downloads each one from CurseForge.
 
 ### Step by step with Prism Launcher
 
 1. Install [Prism Launcher](https://prismlauncher.org/) and sign in with your Minecraft account.
-2. Download `CAE-1.21.1-Port-1.2.3-Client.zip`.
+2. Download `CAE-1.21.1-Port-1.2.4-Client.zip`.
 3. In Prism, click **Add Instance**.
 4. Choose **Import** on the left. Pick the file you downloaded (or drag it into the window).
 5. Click **OK**. Prism downloads the mods. This can take a few minutes.
@@ -38,7 +38,7 @@ the mods, and your launcher downloads each one from CurseForge.
 
 ### Step by step with the CurseForge app
 
-1. Download `CAE-1.21.1-Port-1.2.3-Client.zip`.
+1. Download `CAE-1.21.1-Port-1.2.4-Client.zip`.
 2. In the CurseForge app, open Minecraft, then **My Modpacks**, then **Create Custom Profile**.
 3. Click **import** (the link under the profile form) and pick the file. The app downloads the mods.
 4. Set the memory to 8 GB: **Settings**, then **Minecraft**, then **Java Settings**, then **Allocated Memory**.
@@ -77,14 +77,14 @@ To turn it on again, pick `ComplementaryReimagined_r5.9.3.zip` in the same scree
 
 ## Server
 
-A dedicated server needs **`CAE-1.21.1-Port-1.2.3-Server.zip`**, not the client file. It leaves out client-only mods
+A dedicated server needs **`CAE-1.21.1-Port-1.2.4-Server.zip`**, not the client file. It leaves out client-only mods
 (shaders, zoom, menus and so on) and has its own `README-server.txt`.
 
 ### Steps
 
 1. Install **Java 21** (for example [Temurin](https://adoptium.net)). Check with `java -version`.
 2. Install **Python 3** (only needed for the one-time setup).
-3. Unzip `CAE-1.21.1-Port-1.2.3-Server.zip` into an empty folder.
+3. Unzip `CAE-1.21.1-Port-1.2.4-Server.zip` into an empty folder.
 4. In that folder, run `python setup.py` once. It downloads and runs the NeoForge **21.1.262** installer, then downloads
    the mods whose licences don't allow including them in the zip (from Modrinth and CurseForge, checked by checksum).
    A mod that fails to download is listed with its page, so you can fetch it by hand into `mods/`.
@@ -119,6 +119,21 @@ Other things to know:
 - **Xaero's maps** are included. Map sharing between players works through the server. Keep the server and client
   versions the same.
 - Players and the server must run the **same pack version**.
+
+### If a player gets stuck entering the void trial
+
+Walking into the Arcane Altar's portal clears the player's inventory, puts them in adventure mode, blocks their quest
+rewards and builds the first trial room about two seconds later. If the server stops inside those two seconds, the room
+is never built, and walking in again does nothing. An operator can build it and put the player in it:
+
+    /execute in cae:void run place template cae:start 10000 65 10000
+    /execute in cae:void run setblock 10026 69 10003 cae:start
+    /execute in cae:void run tp <player> 10026 70 10028
+
+To let a player out of the trial altogether, `/advancement grant <player> only cae:end` runs the trial's ending: it sends
+them to the Overworld, puts them back in survival and unblocks their rewards (and announces that they finished the
+pack). The server stops through a watchdog: if it is still running 60 seconds after `/stop`, it exits with code 1, so
+a service manager set to restart on failure starts it again.
 
 ## Updating
 
