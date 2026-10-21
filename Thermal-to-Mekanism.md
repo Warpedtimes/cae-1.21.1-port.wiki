@@ -29,10 +29,10 @@ Thermal machines became:
 | Pyrolyzer | Mekanism Resistive Heater |
 | Multiservo Press | Mekanism Osmium Compressor |
 | Fractionating Still (Refinery) | PneumaticCraft Refinery |
-| Magma Crucible | Create: Metallurgy Industrial Crucible |
-| Blast Chiller | Create: Metallurgy Casting Table |
+| Magma Crucible | Create: Metallurgy Industrial Crucible (made from its own recipe, not the radiant machine) |
+| Blast Chiller | Create: Metallurgy Casting Table (made from its own recipe, not the radiant machine) |
 | Brewer | Mekanism Chemical Infuser |
-| Fluid Encapsulator (Bottler) | Create Spout |
+| Fluid Encapsulator (Bottler) | Create Spout (made on the copper tier, not the radiant machine) |
 | Sequential Fabricator (crafter) | Mekanism Formulaic Assemblicator |
 
 Some pack recipes ran inside Thermal machines. They were remade where they are needed:
@@ -58,7 +58,7 @@ Thermal's dynamos are replaced **by role**, with Mekanism Generators:
 | Lapidary Dynamo | Advanced Solar Generator |
 | Gourmand Dynamo | Wind Generator |
 | Disenchantment Dynamo | Rotational Complex (a stand-in; there is no real counterpart) |
-| RF Coil | Electromagnetic Coil |
+| RF Coil | Electromagnetic Coil (with the RF Coil's recipe: 1 gold ingot and 2 redstone) |
 | Energy Cell | Mekanism Basic Energy Cube |
 | Fluid Cell | Mekanism Basic Fluid Tank |
 | Aqueous Accumulator (water generator) | Mekanism Electric Pump |

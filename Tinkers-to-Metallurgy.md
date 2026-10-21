@@ -35,7 +35,8 @@ allows it:
 - Melting and casting of **redstone** (using the pack's molten redstone) and the redstone block.
 - Melting and casting of **diamond**. Metallurgy has no molten diamond, so the pack adds one (`Molten Diamond`). The
   "engineering circuit" assembly uses 100 mB of it.
-- Melting **entities** in the Industrial Crucible: wraiths and vexes give Liquid Resent. The Create contraption entities
+- Melting **entities** in the Industrial Crucible: a living wraith or vex in a heated crucible gives 10 mB of Liquid
+  Resent every second without dying, like the smeltery did (name-tag them). The Create contraption entities
   give Inertia Essence. Bees give honey.
 - Melting **tar** into superheated anthracene.
 - The 60 **ore stone** meltings (veridium, asurine, crimsite and ochrum blocks into molten copper, zinc, iron or gold).

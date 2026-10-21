@@ -2,6 +2,36 @@
 
 [Home](Home) | [Changes from 1.18.2](Changes-from-1.18.2) | [Known differences](Known-Differences) | [Install](Install)
 
+## 1.2.3
+
+Released 21 October 2026. Fixes from a progression audit. Server-side scripts and data, plus one core mod change (Tinker's Workbench); any 1.2.x
+client joins, and worlds keep working.
+
+- **Chapter 5 onwards could not be finished.** The multiblocks' item, fluid, energy and entity hatches had no recipe,
+  so no multiblock could form. They are craftable now, and the sun temple's Singularity Tank Chamber has its hatches.
+  The Essential Orb ritual now makes a full bucket of Portal Actuation Fluid, not 1 mB.
+- **The void trial could not be finished.** Ice and fire TNT now change magma and stone in the void as they did in
+  1.18.2. The source room's refined fuel superheats a liquid blaze burner. Whirlisprigs drop prairie grass again (for
+  the stem cells).
+- **Shortcuts closed.** Create Encased's machine variants now cost the Create machine plus a casing. Create: Metallurgy no
+  longer casts andesite alloy blocks. A spout no longer turns into a radiant machine. Ars Nouveau's own spell book
+  upgrades are gone, so the pack's book recipes are the only way. Randomium's blacklist works again (no end-game
+  drops or duplicates). The Orb of Temporary Flight is used up and gives 5 minutes of flight. The Tinker's Workbench
+  holds one item.
+- **Earlier unlocks.** Create: Metallurgy's casting table and industrial crucible are made from their own recipes
+  again, not the radiant machine, so source gems and the magic chapters don't wait for chapter 3. The early generators
+  take an Electromagnetic Coil made like Thermal's RF Coil (1 gold ingot, 2 redstone). Name-tagged wraiths and vexes in
+  a heated industrial crucible give Liquid Resent every second again, without dying. "Drilling Machines" opens after
+  Chromatic Creation instead of needing every quest of chapter III.
+- **Ore veins**: Create Ore Excavation veins are as common as in 1.18.2 (they were thousands of blocks apart), and the
+  mod's default veins, which nothing could drill, are gone.
+- **Doors**: pairs of Dramatic Doors tall and short doors no longer open half way. Double door opening is off, so each
+  door opens on its own.
+- Smaller fixes: lootbag rolls that gave nothing, the Artifacts/Reliquary loot share, the Arcane Temple Map searches
+  from where it's made (Overworld only), the void trial's quest-reward lock works for FTB Teams parties, the Source
+  Time Crystal drops with Silk Touch and pays out in the Nether and End, crushed Amethyst Golems return their Charm, and
+  reopening a singleplayer world no longer doubles the task lists.
+
 ## 1.2.2
 
 Released 20 October 2026. Only server-side recipes and structure data changed: any 1.2.x client joins a 1.2.2 server,
