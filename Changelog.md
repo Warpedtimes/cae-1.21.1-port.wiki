@@ -2,6 +2,53 @@
 
 [Home](Home) | [Changes from 1.18.2](Changes-from-1.18.2) | [Known differences](Known-Differences) | [Install](Install)
 
+## 1.2.6
+
+Released 23 October 2026. Fixes from a fourth audit. Almost all server side (scripts, quests, configs and the core
+mod's server logic); any 1.2.x client joins. The Pixie tooltip and Distant Horizons' auto-updater setting need the 1.2.6
+client.
+
+- **Finishing the pack no longer leaves a trap.** Every trial room set your respawn point inside the void and the finale
+  never cleared it, so the next death after finishing sent you back into the void with no way out. The finale clears
+  it now, and players who already finished get it cleared the next time they log in.
+- **A second player entering the dungeon no longer resets the first one.** It used to pull everyone in the void back to
+  the egg room, reset their respawn point, rebuild the room over their machines and delete every dropped item there.
+  Now it only moves the player who walked in. Using a keystone stack still moves everyone in the void to the next room
+  together: the trial is one shared dungeon per server.
+- Quest rewards blocked during the trial could stay blocked for good (leaving the party mid-trial, or a crash). The block
+  now lifts from the team that was blocked, and a team left blocked with nobody in the trial is unblocked when a member
+  logs in.
+- **Sophisticated Storage's copper tier is nerfed like the others.** Copper is new since 1.18.2 and kept the mod's own
+  size, so a copper chest, barrel or shulker box held more than an iron or gold one (45 slots against 27 and 36). It now
+  has 27 slots and no upgrade slot, the same as wood; iron and up keep the 1.18.2 pack's sizes. A copper container placed
+  before this update keeps its 45 slots. Don't tier-upgrade one of those to iron or gold: the upgrade shrinks it and the
+  items in the lost slots are deleted. Empty the last two rows first, or upgrade it straight to diamond.
+- The Orb of Temporary Flight keeps its flight after logging out or dying, for the rest of its time, and a Magic Feather
+  no longer lands you while it runs. It warns you ten seconds before it ends, and gives slow falling if you're in the air
+  when it does.
+- **Liquid Resent works with a normally lit Blaze Burner** under the Industrial Crucible, as the quests say ("heated"). It
+  needed a superheated one.
+- Architect's Palette vertical slabs can be crafted again (none of their recipes loaded).
+- Entangled blocks are back to the 1.18.2 pack's limits: both ends in the same dimension, at most 64 blocks apart. Pairs
+  you already bound keep working.
+- The Vacuumulator no longer corrupts a big merged XP orb it only partly picks up.
+- The Explorer Map in Create: Let The Adventure Begin's rare loot points at a real structure again (it was a blank map).
+- Text: the Pixie's tooltip says Item Drain (not Basin), and chapter 0 no longer promises ore doubling from Create:
+  Metallurgy (it melts a raw ore into one ingot of metal plus slag). The quests now say a Foundry Basin needs a Foundry
+  Lid on top to melt (or a Foundry Mixer to alloy), and which hatches the Advanced Assembler, Particle Accelerator, Arcane
+  Reactor and Essence Extractor need.
+- Distant Horizons no longer offers to update itself: a version newer than the server's can break the connection.
+- The light, ender and signal air left by grenades and bombs is removed even if you walk away or the server restarts
+  within ten seconds.
+- Less server work every tick: the spell-orbit and Essential Orb checks looked at every entity in every dimension.
+- Smaller fixes: a server stop while the sun temple is first placed no longer leaves it half-built; devices re-read
+  their redstone signal after their chunk loads; a quest catalyst's stone no longer vanishes if you walk away during it;
+  the Singularity core no longer re-sprouts over its neighbours on every load; a memory leak per login in the Magic
+  Feather.
+- **Corundum caves are their 1.18.2 size again.** Newer Quark made its corundum caves about six times smaller, so the
+  crystals the early quests ask for were hard to find. Only chunks generated after the update get the bigger caves; in
+  explored or pregenerated areas, look in caves between Y -48 and 64.
+
 ## 1.2.5
 
 Released 22 October 2026. Fixes from a third audit, plus a vein mining key. Server-side scripts, quests and data, plus
