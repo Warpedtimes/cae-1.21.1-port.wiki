@@ -121,8 +121,8 @@ Compressed Creativity, Magic Feather, Spirit, Canary, Fastload, Smooth Boot (Rel
 Entity Collision FPS Fix, Effective, AntiGhost, FancyMenu Video Extension, FancyVideo-API, Decorative Blocks
 Compat, Create: Extended Cogwheels, **The Sound of Rain**.
 
-Infernal Expansion is gone as well. The pack used it for one recipe (gunpowder in glow fire into glowstone dust).
-Glowstone dust can still be obtained.
+Infernal Expansion is gone as well. The pack used it for one recipe (gunpowder in glow fire into glowstone dust). Soul
+fire does that now: drop gunpowder into soul fire, or blow it through soul fire with an Encased Fan (bulk haunting).
 
 ### Other reasons
 

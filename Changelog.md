@@ -2,6 +2,44 @@
 
 [Home](Home) | [Changes from 1.18.2](Changes-from-1.18.2) | [Known differences](Known-Differences) | [Install](Install)
 
+## 1.2.5
+
+Released 22 October 2026. Fixes from a third audit, plus a vein mining key. Server-side scripts, quests and data, plus
+the core mod and some client scripts (tooltips, JEI); any 1.2.x client joins, but the new tooltips, JEI fix and the vein
+mining key need the 1.2.5 client.
+
+- **The void trial is safer.** The egg room could fail to appear (its chunk wasn't loaded yet), leaving the player
+  falling with their spawn point in mid-air. It now loads first and is placed again if it's missing. If the server
+  stops while a trial room is being built, the step finishes when the player logs in again.
+- In an FTB Teams party, one player entering the void trial blocked everyone's quest rewards, and the first one to
+  finish unblocked them for all. They now stay blocked until the last member in the trial finishes it.
+- The STC no longer deletes itself (and the recipe in progress) after 8 ordinary right-clicks. Resetting it now takes 8
+  sneak-right-clicks with an empty hand, counted per player, and is refused while it works.
+- The portal core, the STC, the void portal frame and the trial's start and end blocks can't be blown up any more. The
+  Nuclear Explosive no longer deletes unbreakable blocks (the geode catalysts), and in the void trial explosions keep
+  the protected blocks.
+- **Glowstone is renewable again**: drop gunpowder into soul fire, or blow it through soul fire with an Encased Fan.
+  This replaces Infernal Expansion's glow fire.
+- Redstone melts in a Foundry Basin into liquid redstone, and casts back into a redstone block, as the Chapter 2 quest
+  says.
+- The void rooms' knives and silk-touch pickaxes are unbreakable again (their 1.18.2 "eternal" modifier was lost). The
+  final room has a spare whirlisprig spawner core in a chest beside its spawner.
+- Magic Feather: logging in near a beacon no longer drops you for a few seconds before flight comes back.
+- The PneumaticCraft heat pipe under a boiler keeps working after a singleplayer world is closed and opened again.
+- Emptying a pixie no longer makes a free Utrem Jar.
+- A Source-Time Crystal solved in the Arcane dimension or the void gives ancient debris instead of nothing.
+- The diamond-block portal works only in the Overworld and the Nether, needs a free 7x8 space, and no longer lights a
+  fire as well.
+- The Vacuumulator takes all the experience of merged orbs. Augmented devices stack again after a reload. Time in a
+  Bottle grows crops properly. The Arboreal Extractor can't crash on an unknown boost item.
+- Each player's Alloy Radar has its own cooldown.
+- Stage-locked items stay visible in JEI after `/reload`.
+- Quests now match the port: the PCB impurities, flower and corundum steps name the Create mixer, the Menril quests
+  ask for the right blocks, the vial chain, the sealed machine, the drill tiers, the STC and void portal step and other
+  texts are corrected. Tooltips that described 1.18.2 machines are updated.
+- **Vein mining key**: the "Toggle Vein Mining" key turns vein mining on and off (it starts on); enchanted tools show
+  which.
+
 ## 1.2.4
 
 Released 21 October 2026. Fixes from a second audit. Server-side scripts plus the core mod; any 1.2.x client joins (the
