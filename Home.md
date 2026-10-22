@@ -11,7 +11,7 @@ original author. Please do not ask them for help with this port.
 
 Original pack: <https://www.curseforge.com/minecraft/modpacks/create-arcane-engineering>
 
-## What changed, at a glance
+## Whats changed
 
 - **New engine.** Minecraft 1.21.1, NeoForge 21.1.262, Java 21.
 - **Thermal is gone.** Thermal has no 1.21.1 version. Mekanism and Mekanism Generators took over its machines and
