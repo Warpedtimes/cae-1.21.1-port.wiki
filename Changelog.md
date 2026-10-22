@@ -2,6 +2,34 @@
 
 [Home](Home) | [Changes from 1.18.2](Changes-from-1.18.2) | [Known differences](Known-Differences) | [Install](Install)
 
+## 1.2.7
+
+Released 23 October 2026. Fixes from a fifth audit. Server side except the Pixie ponder scene and the Portstone JEI
+entry, which need the 1.2.7 client; any 1.2.x client joins.
+
+- **Backpack upgrades by right-click stick at once.** Leather, string, a leather pocket, an obelisk or a PCB used on a
+  placed backpack only took effect after its chunk reloaded; breaking or picking up the backpack before then gave back
+  the old one, and the item was gone.
+- **The pack's bombs respect claims.** Nuclear and Tectonic TNT, grenades and minecarts, and the Glacial and Inferno
+  grenades and minecarts, no longer change blocks in another team's claimed chunks unless that team allows explosions. In your own team's (or an ally's) claim they work as
+  before. TNT lit by redstone or fired from a dispenser, and TNT minecarts, have no owner, so they stay out of every claim
+  that doesn't allow explosions, like vanilla TNT. The ice and fire TNT conversions are not affected.
+- The Tinker's Workbench could copy augments onto a second item when two clicks landed in the same tick.
+- No more free redstone: Regions Unexplored's raw redstone block (made from 4 redstone) no longer counts as redstone ore.
+- No more soul sand from dirt: Mekanism's soul soil to soul sand crushing is gone (soul sand comes from the Nether and
+  wraiths, as in 1.18.2).
+- Architect's Palette vertical slabs: 3 slabs make 3 vertical slabs again (6 made slabs out of nothing).
+- Waystones' Portstones are removed with the other placeable teleporters.
+- Wraiths spawn as often as in 1.18.2 (weight 8; it had dropped to 5).
+- Every Arcane Temple Map points to the nearest temple, even one someone has already visited (it used to send each later
+  player to the next temple, tens of thousands of blocks further).
+- A Heater now notices lava, magma or fire placed next to it after it was built.
+- Shift-clicking no longer tops up a device's output slot.
+- The Pixie ponder scene shows how pixies are made in this version (no Utrem Jar step).
+- Smaller fixes: Create's mud mixing recipe works; the Create: Easy Structures epic chest's book has the intended
+  enchantments; the admin tip names `clearItems.js`; drawing a temple map no longer flashes a cartography screen; a few
+  per-tick entity scans are cheaper.
+
 ## 1.2.6
 
 Released 23 October 2026. Fixes from a fourth audit. Almost all server side (scripts, quests, configs and the core
