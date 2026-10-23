@@ -2,6 +2,21 @@
 
 [Home](Home) | [Changes from 1.18.2](Changes-from-1.18.2) | [Known differences](Known-Differences) | [Install](Install)
 
+## 1.2.8
+
+Released 23 October 2026. The trial and Potion of Luck fixes are server side; the tooltip and framed block changes need
+the 1.2.8 client; any 1.2.x client joins.
+
+- **Quest rewards are blocked during the void trial again.** A script error stopped the block from ever taking effect in
+  1.21.1, so the earlier trial fixes (rewards staying blocked, party members) never applied either. They do now.
+- **Framed blocks disguised as a Create casing join up** with each other and with real casings, the way the casings do.
+  FramedBlocks ships this switched off; the pack turns it on.
+- The pack's hint lines in item tooltips are gray instead of purple.
+- The Source Gem no longer shows Ars Nouveau's line about the Imbuement Chamber, which doesn't make Source Gems in this
+  pack.
+- The Fragment of Patience tooltip is split into separate lines.
+- The Potion of Luck from loot chests has a gray description instead of a purple one.
+
 ## 1.2.7
 
 Released 23 October 2026. Fixes from a fifth audit. Server side except the Pixie ponder scene and the Portstone JEI
