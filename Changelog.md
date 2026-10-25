@@ -14,6 +14,9 @@ Released 25 October 2026. Everyone needs the 1.3.0 client: a 1.2.x client can't 
 - **Bundles are switched on** (6 rabbit hide and 2 string), so Leather Pockets (a bundle and an iron ingot) and the
   task that asks for a bundle work. 1.21.1 keeps bundles behind the vanilla "bundle" experiment; the server's world has
   it on, and new worlds start with it, singleplayer ones included (it is ticked under Experiments on Create World).
+- **Rabbit hide can be cut from leather**: one leather makes four hides on the Mechanical Saw, or on a cutting board
+  with a knife.
+- FindMe's search (Y over an item) reaches 24 blocks instead of 8.
 - **Funnels on one block take turns**: four funnels pulling a trickle out of one chest share it instead of the first
   getting everything, and with plenty of items they all pull at once.
 - Distant Horizons no longer leaves a see-through band or black gaps past the normal view distance without shaders.
