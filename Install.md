@@ -149,7 +149,14 @@ a service manager set to restart on failure starts it again.
 
 ## Updating
 
-Back up your world before you update. Each release is a full pack: import the new Client zip as a **new** instance and
-copy your `saves` folder over if you want to keep a world. On a server, unzip the new Server zip over the old folder,
+Back up your world before you update. Each release is a full pack: import the new Client zip as a **new** instance,
+then, with the game closed, copy these from the old instance's folder (in Prism: right-click the instance, **Folder**)
+into the new one's:
+
+- `xaero`: your Xaero's maps and waypoints. Without it the map starts empty.
+- `saves`, if you want to keep a singleplayer world.
+- `options.txt` and `servers.dat`: your settings, key binds and server list.
+
+On a server, unzip the new Server zip over the old folder,
 run `python setup.py` again, and delete jars from `mods/` that the new release no longer lists. Check the
 [Changelog](Changelog) first.
