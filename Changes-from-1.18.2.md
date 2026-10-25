@@ -28,7 +28,7 @@ compatibility fixes.
 | Original | Now | Page |
 |---|---|---|
 | Thermal Series (Foundation, Expansion, Innovation, Integration, Locomotion) | Mekanism and Mekanism Generators, plus pack items | [Thermal to Mekanism](Thermal-to-Mekanism) |
-| Tinkers' Construct | Create: Metallurgy | [Tinkers to Metallurgy](Tinkers-to-Metallurgy) |
+| Tinkers' Construct | Create: Metallurgy (the smeltery), CAE Tools (the tools and weapons) | [Tinkers to Metallurgy](Tinkers-to-Metallurgy) |
 | Multiblocked and Custom Machinery | Multiblocked2 (all pack machines rebuilt) | [Removed and Remapped](Removed-and-Remapped) |
 | Oculus and Rubidium or Embeddium | Iris and Sodium | [Removed and Remapped](Removed-and-Remapped) |
 | Game Stages and Item Filters | KubeJS 7 stages and FTB Filter System | [Removed and Remapped](Removed-and-Remapped) |

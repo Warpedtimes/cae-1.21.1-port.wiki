@@ -12,6 +12,7 @@ These are the mods the port added, or brought in to replace something. Authors a
 | Mekanism | Replaces Thermal's machines. See [Thermal to Mekanism](Thermal-to-Mekanism). |
 | Mekanism Generators | Replaces Thermal's dynamos. |
 | Create: Metallurgy | Replaces Tinkers' smeltery and casting. See [Tinkers to Metallurgy](Tinkers-to-Metallurgy). |
+| CAE Tools | Tinkers' Construct's tools and weapons, built for this pack (with Mantle inside). Metal parts are cast on Metallurgy's table. |
 | Multiblocked2 | Replaces Multiblocked and Custom Machinery. All the pack's machines were rebuilt on it. |
 | FTB Filter System and FTB XMod Compat | Quest item filters (replacing Item Filters), and the link between FTB Quests and KubeJS. |
 | Create: Prismatic Shine | Replaces Create: Crystal Clear. |

@@ -42,7 +42,7 @@ In testing, every quest item can be made, except two that are unobtainable by de
   loot give Mekanism's steel and the other two are hidden.
 - **Rose gold, cinnabar, niter and apatite** are gone. The original pack hid or removed them anyway.
 - **Blood Slime Ball.** Blood comes from rotten flesh in a heated Create mixer instead of the Tinkers smeltery, and
-  compacting turns it into a ball. Tinkers' blood slime islands are gone.
+  compacting turns it into a ball. The blood slime islands are back in the Nether with CAE Tools.
 - **Molten diamond** is a fluid added by the pack, because Metallurgy has none.
 
 ## AE2 seeds and Ars Nouveau

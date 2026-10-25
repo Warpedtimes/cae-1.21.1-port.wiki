@@ -8,7 +8,22 @@ The original pack used **Tinkers' Construct** for its smeltery, melting and cast
 Minecraft 1.21.1 version.** The port uses **Create: Metallurgy** instead. It fits the rest of the pack, and every early
 smeltery quest can be done with it.
 
-Only the melting and casting were replaced. Other parts of Tinkers are not in the pack.
+Only the melting and casting were replaced. Tinkers' tools and weapons are back as **CAE Tools** (since 1.3.0), built
+for this pack; the smeltery, armor and gadgets are not.
+
+## Tools and weapons (CAE Tools)
+
+- **Tables.** The Tinker Station, Part Builder and Crafting Station are made as in Tinkers. The Tinker's Anvil, for
+  the big tools of four parts, is three blocks of brass (or another alloy) over four seared
+  blocks: smelt grout into seared bricks, and four bricks make a block.
+- **Metal parts** are cast on Create: Metallurgy's **Casting Table**. The mold is a gold cast: pour 90 mB of molten
+  gold over a part on the table, and the part is used up. Melt metals in the Foundry Basin or Industrial Crucible as
+  usual; manyullyn, hepatizon and Tinkers' other alloys mix in Metallurgy's alloying.
+- **Other materials** (wood, stone, bone, string and so on) are shaped in the Part Builder with a pattern.
+- **Where to find things.** Cobalt ore is in the Nether, and slime islands float over the Overworld and its oceans,
+  the Nether's lava seas and the End, in chunks that haven't been explored yet. Ancient tools turn up in chests.
+- **Necrotic bone.** Tinkers' necrotic materials and modifier take the pack's necrotic bone (haunt a bone), since
+  wither skeletons drop Architect's Palette's withered bones.
 
 ## What replaced what
 

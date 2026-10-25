@@ -2,6 +2,22 @@
 
 [Home](Home) | [Changes from 1.18.2](Changes-from-1.18.2) | [Known differences](Known-Differences) | [Install](Install)
 
+## 1.3.0
+
+Released 25 October 2026. Everyone needs the 1.3.0 client: a 1.2.x client can't join a server running it.
+
+- **Tinkers' tools and weapons are back** as CAE Tools: the Tinker Station, Part Builder and Tinker's Anvil, the
+  tools from pickaxes to longbows, and their modifiers. Metal parts are cast on Create: Metallurgy's casting table,
+  with gold casts as the molds; other materials are shaped in the Part Builder. The smeltery, armor and gadgets
+  stay out. Cobalt ore is back in the Nether and slime islands in every dimension, in chunks that haven't been
+  explored yet. See [Tinkers to Metallurgy](Tinkers-to-Metallurgy).
+- **Bundles are switched on** (6 rabbit hide and 2 string), so Leather Pockets (a bundle and an iron ingot) and the
+  task that asks for a bundle work. 1.21.1 keeps bundles behind the vanilla "bundle" experiment; the server's world has
+  it on, and new worlds start with it, singleplayer ones included (it is ticked under Experiments on Create World).
+- **Funnels on one block take turns**: four funnels pulling a trickle out of one chest share it instead of the first
+  getting everything, and with plenty of items they all pull at once.
+- Distant Horizons no longer leaves a see-through band or black gaps past the normal view distance without shaders.
+
 ## 1.2.8
 
 Released 23 October 2026. The trial and Potion of Luck fixes are server side; the tooltip and framed block changes need

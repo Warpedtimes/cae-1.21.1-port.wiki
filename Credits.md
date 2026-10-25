@@ -18,6 +18,10 @@ Every mod below belongs to its authors. The pack only downloads and uses them. T
 
 The pack also contains one mod of its own, `cae-3.0.0.jar` (source in `core/`). It is part of the port.
 
+**CAE Tools** (`caetools`) is Tinkers' Construct's tools and weapons, rebuilt for this pack from **BeNach0C**'s
+1.21.1 port of Tinkers' Construct and Mantle by **SlimeKnights** (MIT licence, included in the jar), with help from
+**Maf1sher**'s port.
+
 | Mod | Author(s) | Page |
 |---|---|---|
 | Advancement Plaques [Forge] | Grend_G | [link](https://www.curseforge.com/minecraft/mc-mods/advancement-plaques) |
