@@ -149,7 +149,6 @@ The pack also contains one mod of its own, `cae-3.0.0.jar` (source in `core/`). 
 | Kiwi 🥝 (Forge) | Snownee | [link](https://www.curseforge.com/minecraft/mc-mods/kiwi) |
 | KleeSlabs | BlayTheNinth | [link](https://www.curseforge.com/minecraft/mc-mods/kleeslabs) |
 | Konkrete [Forge] | Keksuccino | [link](https://www.curseforge.com/minecraft/mc-mods/konkrete) |
-| Kotlin for Forge | thedarkcolour | [link](https://modrinth.com/mod/kotlin-for-forge) |
 | KubeJS | Lat | [link](https://www.curseforge.com/minecraft/mc-mods/kubejs) |
 | KubeJS Additions | ILIKEPIEFOO2 | [link](https://www.curseforge.com/minecraft/mc-mods/kubejs-additions) |
 | KubeJS Create | Lat | [link](https://www.curseforge.com/minecraft/mc-mods/kubejs-create) |
@@ -225,12 +224,11 @@ The pack also contains one mod of its own, `cae-3.0.0.jar` (source in `core/`). 
 | Towns and Towers | Biban_Auriu, Kubek, Cristelknight | [link](https://modrinth.com/mod/towns-and-towers) |
 | UnionLib | Stereowalker | [link](https://modrinth.com/mod/unionlib) |
 | Valhelsia Core | ValhelsiaTeam, Vaelzan, Khytwel, Stal | [link](https://www.curseforge.com/minecraft/mc-mods/valhelsia-core) |
+| Unified Xaero Worldmap | Navrelis | [link](https://www.curseforge.com/minecraft/mc-mods/unified-xaero-worldmap) |
 | Vein Mining (Fabric/Forge/Quilt) | TheIllusiveC4 | [link](https://www.curseforge.com/minecraft/mc-mods/vein-mining) |
 | Waystones | BlayTheNinth | [link](https://www.curseforge.com/minecraft/mc-mods/waystones) |
-| Xaero's Maps: Multiplayer+ | alinco8 | [link](https://modrinth.com/mod/xaeros-maps-multiplayer-plus) |
 | Xaero's Minimap | thexaero | [link](https://modrinth.com/mod/xaeros-minimap) |
 | Xaero's World Map | thexaero | [link](https://modrinth.com/mod/xaeros-world-map) |
-| YetAnotherConfigLib (YACL) | isxander | [link](https://modrinth.com/mod/yacl) |
 | YUNG's API | Refresh Studios (team), YUNGNICKYOUNG, Drullkus | [link](https://modrinth.com/mod/yungs-api) |
 | YUNG's Better Desert Temples | Refresh Studios (team), TeraBuildsStuff, YUNGNICKYOUNG, Drullkus | [link](https://modrinth.com/mod/yungs-better-desert-temples) |
 | YUNG's Better Dungeons | Refresh Studios (team), Acarii, YUNGNICKYOUNG, Drullkus | [link](https://modrinth.com/mod/yungs-better-dungeons) |

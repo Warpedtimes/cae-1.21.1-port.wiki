@@ -2,6 +2,16 @@
 
 [Home](Home) | [Changes from 1.18.2](Changes-from-1.18.2) | [Known differences](Known-Differences) | [Install](Install)
 
+## 1.3.1
+
+Released 25 October 2026. Every teammate needs the 1.3.1 client for map sharing. When you import it, copy your `xaero`
+folder over from the old instance (see [Install](Install#updating)) so your own map joins your team's.
+
+- **Teammates share one map.** Players in the same FTB team see each other's explored map on Xaero's World Map and
+  minimap: a new area shows up for the others within seconds, and a teammate who was offline gets it on joining,
+  even on an empty map. Caves and every dimension are shared. Unified Xaero Worldmap replaces Xaero's Maps:
+  Multiplayer+, which shared with the whole server and didn't fill in a new player's map. Waypoints stay your own.
+
 ## 1.3.0
 
 Released 25 October 2026. Everyone needs the 1.3.0 client: a 1.2.x client can't join a server running it.

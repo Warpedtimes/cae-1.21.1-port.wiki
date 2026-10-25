@@ -84,7 +84,7 @@ Farsight, which keeps chunks your game has already received beyond the server's 
 |---|---|
 | Xaero's Minimap | The minimap. On a server it also shows other players on the map. |
 | Xaero's World Map | The big map. |
-| Xaero's Maps: Multiplayer+ | Shares explored map tiles between players through the server. Players without it can still join. |
+| Unified Xaero Worldmap | Shares the explored world map between players in the same FTB team, through the server. Players without it can still join. |
 
 Xaero's mods must be the **same version** on the server and on every client. Do not add your own copies.
 
@@ -136,5 +136,4 @@ These mods stopped at an old version. Another project carries each one on, and t
 ## Libraries
 
 Some mods are only here because another mod needs them. Examples are Athena, AzureLib, CraterLib, GlitchCore, GuideME,
-KilaGraph, Kotlin for Forge, Melody, Resourceful Lib, Searchables, YetAnotherConfigLib and Zeta. They add nothing you
-use directly.
+KilaGraph, Melody, Resourceful Lib, Searchables and Zeta. They add nothing you use directly.
