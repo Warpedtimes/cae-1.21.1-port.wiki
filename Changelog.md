@@ -2,6 +2,31 @@
 
 [Home](Home) | [Changes from 1.18.2](Changes-from-1.18.2) | [Known differences](Known-Differences) | [Install](Install)
 
+## 1.3.2
+
+Released 27 October 2026. A 1.3.1 client still joins; update to get the singleplayer fixes and the Discord status.
+
+- **Discord status** shows the pack again: "Playing Create: Arcane Engineering" with the pack's logo and emblem and the
+  original pack's lines, instead of Simple RPC's plain Minecraft defaults with your player head.
+- **Server option: the wooden axe lifts the geode catalysts** (off by default). After an op runs
+  `/caecatalystlift on`, right-clicking a veridium, asurine, ochrum or crimsite catalyst with a wooden axe lifts it
+  10 blocks up, as with the skystone catalyst, for geodes that are flooded. The setting is saved in the world;
+  `/caecatalystlift off` turns it off again. In singleplayer the world's owner can use it without cheats.
+- **Singleplayer fixes** (from a singleplayer audit; everything before was tested on the server):
+  - Tinkers' (CAE Tools) left-click abilities work in singleplayer: the longbow, crossbow, fishing rod, the staffs and
+    the melting pan never ran their left-click-on-a-block effects there, because the game's own copy of you and the
+    world's copy shared one set of tool data.
+  - Glow, ender and signal air from a bomb thrown just before leaving a world now goes away after you come back,
+    instead of staying (signal air kept powering blocks).
+  - Create's Mysterious Conversion page in JEI shows soul sand to soulless sand once, and now on servers too (it was
+    missing there, and repeated in singleplayer).
+  - Backups: once an hour instead of every 30 minutes, without Distant Horizons' far-terrain data and without the
+    preview picture (each backup was a full extra copy of that data).
+  - Changes reach the disk within about a minute and a half instead of up to five and a half, so a crash loses less.
+  - New installs simulate 8 chunks around you in singleplayer (as on the server) instead of 12.
+  - Distant Horizons no longer posts its "mod detected" and "garbage collector" warnings in chat at every join.
+  - [Install](Install#singleplayer) has a Singleplayer section.
+
 ## 1.3.1
 
 Released 25 October 2026. Every teammate needs the 1.3.1 client for map sharing. When you import it, copy your `xaero`

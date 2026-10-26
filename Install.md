@@ -2,7 +2,7 @@
 
 [Home](Home) | [Changes from 1.18.2](Changes-from-1.18.2) | [Known differences](Known-Differences) | [Credits](Credits)
 
-This page covers **Create: Arcane Engineering (1.21.1 Port)**, version 1.3.1.
+This page covers **Create: Arcane Engineering (1.21.1 Port)**, version 1.3.2.
 
 You need:
 
@@ -18,14 +18,14 @@ pack file tells the launcher what to download.
 
 ## Client (playing)
 
-The client download is **`CAE-1.21.1-Port-1.3.1-Client.zip`** on the
+The client download is **`CAE-1.21.1-Port-1.3.2-Client.zip`** on the
 [Releases page](https://github.com/Warpedtimes/cae-1.21.1-port/releases). It is a CurseForge-format modpack: it lists
 the mods, and your launcher downloads each one from CurseForge.
 
 ### Step by step with Prism Launcher
 
 1. Install [Prism Launcher](https://prismlauncher.org/) and sign in with your Minecraft account.
-2. Download `CAE-1.21.1-Port-1.3.1-Client.zip`.
+2. Download `CAE-1.21.1-Port-1.3.2-Client.zip`.
 3. In Prism, click **Add Instance**.
 4. Choose **Import** on the left. Pick the file you downloaded (or drag it into the window).
 5. Click **OK**. Prism downloads the mods. This can take a few minutes.
@@ -38,7 +38,7 @@ the mods, and your launcher downloads each one from CurseForge.
 
 ### Step by step with the CurseForge app
 
-1. Download `CAE-1.21.1-Port-1.3.1-Client.zip`.
+1. Download `CAE-1.21.1-Port-1.3.2-Client.zip`.
 2. In the CurseForge app, open Minecraft, then **My Modpacks**, then **Create Custom Profile**.
 3. Click **import** (the link under the profile form) and pick the file. The app downloads the mods.
 4. Set the memory to 8 GB: **Settings**, then **Minecraft**, then **Java Settings**, then **Allocated Memory**.
@@ -75,16 +75,35 @@ To turn it on again, pick `ComplementaryReimagined_r5.9.3.zip` in the same scree
   must match exactly, or you are disconnected when you log in.
 - Do not mix in mods made for 1.18.2, 1.20.1 or Forge. They will not load.
 
+### Singleplayer
+
+The same client pack plays singleplayer. Press **Singleplayer**, then **Create New World**.
+
+- **Difficulty** starts on Normal there; the pack's server runs on Easy. Pick what you like.
+- **Experiments**: Bundles is ticked for you (the Leather Pocket and a quest need bundles). Leave it on.
+- **Allow Cheats** is off by default. Without it you can't run operator commands, such as the ones under
+  [If a player gets stuck entering the void trial](#if-a-player-gets-stuck-entering-the-void-trial). Open to LAN with
+  Allow Cheats on turns them on until you leave the world. The world's owner can always use `/caecatalystlift`.
+- **Memory**: singleplayer runs a server inside the game, so it needs more than joining a server. 8 GB works; if your
+  computer has 16 GB or more, give the game 10 GB.
+- **Far terrain**: Distant Horizons draws far terrain by generating it in the background, which uses CPU and adds a
+  few hundred MB to each world. To stop it, set `generatorPlan = "DISABLED"` in `config/DistantHorizons.toml` (the
+  terrain you have visited still shows).
+- **Backups**: FTB Backups zips your world every hour into the instance's `backups` folder and keeps the newest 5
+  (for all your worlds together). A chat line says when it runs.
+- **Pausing**: Esc pauses the whole world, machines too. Open to LAN keeps it running while the menu is open.
+- **Maps**: Xaero's maps work as usual. Sharing the map with your team is a server feature.
+
 ## Server
 
-A dedicated server needs **`CAE-1.21.1-Port-1.3.1-Server.zip`**, not the client file. It leaves out client-only mods
+A dedicated server needs **`CAE-1.21.1-Port-1.3.2-Server.zip`**, not the client file. It leaves out client-only mods
 (shaders, zoom, menus and so on) and has its own `README-server.txt`.
 
 ### Steps
 
 1. Install **Java 21** (for example [Temurin](https://adoptium.net)). Check with `java -version`.
 2. Install **Python 3** (only needed for the one-time setup).
-3. Unzip `CAE-1.21.1-Port-1.3.1-Server.zip` into an empty folder.
+3. Unzip `CAE-1.21.1-Port-1.3.2-Server.zip` into an empty folder.
 4. In that folder, run `python setup.py` once. It downloads and runs the NeoForge **21.1.262** installer, then downloads
    the mods whose licences don't allow including them in the zip (from Modrinth and CurseForge, checked by checksum).
    A mod that fails to download is listed with its page, so you can fetch it by hand into `mods/`.
